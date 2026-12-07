@@ -1,0 +1,8 @@
+# Playable build goes on the Releases page
+/GermStopper.exe
+/GermStopper_Data/
+/MonoBleedingEdge/
+/UnityCrashHandler64.exe
+/UnityPlayer.dll
+/*_BurstDebugInformation_DoNotShip/
+Thumbs.db
